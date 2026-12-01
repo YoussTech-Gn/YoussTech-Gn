@@ -5,7 +5,7 @@
 <br/>
 
 [![Website](https://img.shields.io/badge/Website-YoussTech-ff682c?style=flat-square)](https://www.yousstech.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin)](https://linkedin.com/in/mouhamed-gn-419373428)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/yousstech)
 [![Email](https://img.shields.io/badge/Email-Contact-30363d?style=flat-square)](mailto:mouhammed001@proton.me)
 
 </div>
@@ -84,7 +84,7 @@ My focus is on making AI-assisted development more consistent and turning practi
 
 Open to collaboration on developer tools, AI engineering and useful software products.
 
-[Website](https://www.yousstech.com) · [LinkedIn](https://linkedin.com/in/mouhamed-gn-419373428) · [Instagram](https://instagram.com/yousstech.dev) · [Email](mailto:mouhammed001@proton.me)
+[Website](https://www.yousstech.com) · [LinkedIn](https://www.linkedin.com/in/yousstech) · [Instagram](https://instagram.com/yousstech.dev) · [Email](mailto:mouhammed001@proton.me)
 
 <div align="center">
 
