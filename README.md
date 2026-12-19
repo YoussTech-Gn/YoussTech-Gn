@@ -4,13 +4,16 @@
 
 <br/>
 
-[![Website](https://img.shields.io/badge/Website-YoussTech-ff682c?style=flat-square)](https://www.yousstech.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/mouhamed-gn-419373428)
-[![Email](https://img.shields.io/badge/Email-Contact-30363d?style=flat-square)](mailto:mouhammed001@proton.me)
+<a href="https://www.yousstech.com"><img src="./assets/btn-website.svg" height="36" alt="Website" /></a>
+<a href="https://www.linkedin.com/in/mouhamed-gn-419373428"><img src="./assets/btn-linkedin.svg" height="36" alt="LinkedIn" /></a>
+<a href="https://instagram.com/yousstech.dev"><img src="./assets/btn-instagram.svg" height="36" alt="Instagram" /></a>
+<a href="mailto:mouhammed001@proton.me"><img src="./assets/btn-email.svg" height="36" alt="Email" /></a>
+
+<br/><br/>
+
+<img src="./assets/creative-panel.svg" width="100%" alt="I don't just write code. I design how it feels: design, build, launch" />
 
 </div>
-
-## About me
 
 I'm Mouhamed Youssef, a software and agentic AI engineer building developer tools, intelligent workflows, and web and mobile applications through YoussTech.
 
@@ -26,7 +29,7 @@ My focus is on making AI-assisted development more consistent and turning practi
 <h3><a href="https://github.com/YoussTech-Gn/agentbrief">AgentBrief</a></h3>
 <p>Write project instructions once. Generate the files your AI coding agents read.</p>
 <p><code>TypeScript</code> <code>CLI</code> <code>AI Agents</code></p>
-<a href="https://www.npmjs.com/package/@coddrex/agentbrief"><img src="https://img.shields.io/npm/v/@coddrex/agentbrief?style=flat-square&color=ff682c" alt="npm version"/></a>
+<a href="https://www.npmjs.com/package/@coddrex/agentbrief"><img src="https://img.shields.io/npm/v/@coddrex/agentbrief?style=flat-square&color=ff4d1c" alt="npm version"/></a>
 <br/><a href="https://github.com/YoussTech-Gn/agentbrief">Explore repository →</a>
 </td>
 <td width="50%" valign="top">
