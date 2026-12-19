@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/profile-banner.svg" width="100%" alt="YoussTech — Software and Agentic AI Engineer" />
+<img src="./assets/profile-banner-v2.svg" width="100%" alt="YoussTech — Software and Agentic AI Engineer" />
 
 <br/>
 
@@ -8,8 +8,6 @@
 <a href="https://www.linkedin.com/in/mouhamed-gn-419373428"><img src="./assets/btn-linkedin.svg" height="36" alt="LinkedIn" /></a>
 <a href="https://instagram.com/yousstech.dev"><img src="./assets/btn-instagram.svg" height="36" alt="Instagram" /></a>
 <a href="mailto:mouhammed001@proton.me"><img src="./assets/btn-email.svg" height="36" alt="Email" /></a>
-
-<br/><br/>
 
 <img src="./assets/creative-panel.svg" width="100%" alt="I don't just write code. I design how it feels: design, build, launch" />
 
