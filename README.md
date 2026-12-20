@@ -44,12 +44,15 @@
 
 ## Let's connect
 
-Open to collaboration on developer tools, AI engineering and useful software products.
-
-[Website](https://www.yousstech.com) · [LinkedIn](https://www.linkedin.com/in/mouhamed-gn-419373428) · [Instagram](https://instagram.com/yousstech.dev) · [Email](mailto:mouhammed001@proton.me)
-
 <div align="center">
-
-**Engineering intelligence. Building real products.**
-
+<picture>
+  <source media="(max-width: 600px)" srcset="./assets/connect-phone.svg">
+  <img width="100%" src="./assets/connect.svg" alt="Let's build something real. Open to collaboration on developer tools, AI engineering and useful software products. Engineering intelligence, building real products." />
+</picture>
+<p>
+<a href="https://www.yousstech.com"><img src="./assets/btn-website.svg" height="36" alt="Website" /></a>
+<a href="https://www.linkedin.com/in/mouhamed-gn-419373428"><img src="./assets/btn-linkedin.svg" height="36" alt="LinkedIn" /></a>
+<a href="https://instagram.com/yousstech.dev"><img src="./assets/btn-instagram.svg" height="36" alt="Instagram" /></a>
+<a href="mailto:mouhammed001@proton.me"><img src="./assets/btn-email.svg" height="36" alt="Email" /></a>
+</p>
 </div>
