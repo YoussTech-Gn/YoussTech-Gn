@@ -1,25 +1,18 @@
 <div align="center">
 
-<img src="./assets/profile-banner-v2.svg" width="100%" alt="YoussTech — Software and Agentic AI Engineer" />
+<picture>
+<source media="(max-width: 600px)" srcset="./assets/hero-phone.svg">
+<img src="./assets/hero.svg" width="100%" alt="I am Mouhamed Youssef, a software and agentic AI engineer. I build developer tools, intelligent workflows, and web and mobile apps through YoussTech. My focus: consistent AI-assisted development. I do not just write code, I design how it feels: design, build, launch.">
+</picture>
 
-<br/>
-
+<p>
 <a href="https://www.yousstech.com"><img src="./assets/btn-website.svg" height="36" alt="Website" /></a>
 <a href="https://www.linkedin.com/in/mouhamed-gn-419373428"><img src="./assets/btn-linkedin.svg" height="36" alt="LinkedIn" /></a>
 <a href="https://instagram.com/yousstech.dev"><img src="./assets/btn-instagram.svg" height="36" alt="Instagram" /></a>
 <a href="mailto:mouhammed001@proton.me"><img src="./assets/btn-email.svg" height="36" alt="Email" /></a>
-
-<img src="./assets/creative-title.svg" width="560" alt="I don't just write code. I design how it feels." />
-
-<img src="./assets/creative-design.svg" width="270" alt="Design: shape the idea. Interfaces, motion and visual identity" />
-<img src="./assets/creative-build.svg" width="270" alt="Build: write the system. Agent tools, web and mobile" />
-<img src="./assets/creative-launch.svg" width="270" alt="Launch: put it in a hand. Real products that keep running" />
+</p>
 
 </div>
-
-I'm Mouhamed Youssef, a software and agentic AI engineer building developer tools, intelligent workflows, and web and mobile applications through YoussTech.
-
-My focus is on making AI-assisted development more consistent and turning practical problems into useful software.
 
 ## Featured projects
 
