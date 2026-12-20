@@ -2,7 +2,7 @@
 
 <picture>
 <source media="(max-width: 600px)" srcset="./assets/hero-phone.svg">
-<img src="./assets/hero.svg" width="100%" alt="I am Mouhamed Youssef, a software and agentic AI engineer. I build developer tools, intelligent workflows, and web and mobile apps through YoussTech. My focus: consistent AI-assisted development. I do not just write code, I design how it feels: design, build, launch.">
+<img src="./assets/hero.svg" width="100%" alt="I am Mouhamed Youssef, a software and agentic AI engineer. I build developer tools, intelligent workflows, and web and mobile apps through YoussTech. I build tools that keep AI coding consistent: design, build, launch.">
 </picture>
 
 <p>
@@ -49,10 +49,4 @@
   <source media="(max-width: 600px)" srcset="./assets/connect-phone.svg">
   <img width="100%" src="./assets/connect.svg" alt="Let's build something real. Open to collaboration on developer tools, AI engineering and useful software products. Engineering intelligence, building real products." />
 </picture>
-<p>
-<a href="https://www.yousstech.com"><img src="./assets/btn-website.svg" height="36" alt="Website" /></a>
-<a href="https://www.linkedin.com/in/mouhamed-gn-419373428"><img src="./assets/btn-linkedin.svg" height="36" alt="LinkedIn" /></a>
-<a href="https://instagram.com/yousstech.dev"><img src="./assets/btn-instagram.svg" height="36" alt="Instagram" /></a>
-<a href="mailto:mouhammed001@proton.me"><img src="./assets/btn-email.svg" height="36" alt="Email" /></a>
-</p>
 </div>
