@@ -36,9 +36,10 @@
 ## GitHub activity
 
 <div align="center">
-<img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=YoussTech-Gn&theme=github_dark" alt="GitHub contribution activity" />
-<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=YoussTech-Gn&theme=github_dark" alt="Languages by commit" />
-<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=YoussTech-Gn&theme=github_dark" alt="GitHub statistics" />
+<picture>
+  <source media="(max-width: 600px)" srcset="./assets/activity-phone.svg">
+  <img width="100%" src="./assets/activity.svg" alt="GitHub activity: contributions over the last year, pull requests, public repositories and active days" />
+</picture>
 </div>
 
 ## Let's connect

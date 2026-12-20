@@ -1,0 +1,39 @@
+name: Update activity card
+
+on:
+  schedule:
+    - cron: '23 5 * * *'
+  workflow_dispatch:
+  push:
+    paths: ['activity/**', '.github/workflows/activity.yml']
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+
+      # Space Grotesk (SIL OFL) is fetched at run time instead of being stored in the repository.
+      - name: Get fonts
+        run: |
+          mkdir -p activity/fonts
+          base=https://fonts.gstatic.com/s/spacegrotesk/v22
+          curl -fsS -o activity/fonts/sg600.ttf $base/V8mQoQDjQSkFtoMM3T6r8E7mF71Q-gOoraIAEj42Vksj.ttf
+          curl -fsS -o activity/fonts/sg700.ttf $base/V8mQoQDjQSkFtoMM3T6r8E7mF71Q-gOoraIAEj4PVksj.ttf
+
+      - name: Draw the cards
+        run: python3 activity/build.py
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+
+      - name: Save them if they changed
+        run: |
+          git add assets/activity.svg assets/activity-phone.svg
+          git diff --cached --quiet && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Update activity card"
+          git push
