@@ -9,7 +9,11 @@
 <a href="https://instagram.com/yousstech.dev"><img src="./assets/btn-instagram.svg" height="36" alt="Instagram" /></a>
 <a href="mailto:mouhammed001@proton.me"><img src="./assets/btn-email.svg" height="36" alt="Email" /></a>
 
-<img src="./assets/creative-panel.svg" width="100%" alt="I don't just write code. I design how it feels: design, build, launch" />
+<img src="./assets/creative-title.svg" width="560" alt="I don't just write code. I design how it feels." />
+
+<img src="./assets/creative-design.svg" width="270" alt="Design: shape the idea. Interfaces, motion and visual identity" />
+<img src="./assets/creative-build.svg" width="270" alt="Build: write the system. Agent tools, web and mobile" />
+<img src="./assets/creative-launch.svg" width="270" alt="Launch: put it in a hand. Real products that keep running" />
 
 </div>
 
@@ -19,58 +23,21 @@ My focus is on making AI-assisted development more consistent and turning practi
 
 ## Featured projects
 
-### Developer tools & AI engineering
-
-<table>
-<tr>
-<td width="50%" valign="top">
-<h3><a href="https://github.com/YoussTech-Gn/agentbrief">AgentBrief</a></h3>
-<p>Write project instructions once. Generate the files your AI coding agents read.</p>
-<p><code>TypeScript</code> <code>CLI</code> <code>AI Agents</code></p>
-<a href="https://www.npmjs.com/package/@coddrex/agentbrief"><img src="https://img.shields.io/npm/v/@coddrex/agentbrief?style=flat-square&color=ff4d1c" alt="npm version"/></a>
-<br/><a href="https://github.com/YoussTech-Gn/agentbrief">Explore repository →</a>
-</td>
-<td width="50%" valign="top">
-<h3><a href="https://github.com/YoussTech-Gn/Provenia">Provenia</a></h3>
-<p>Reference-led UI design skill for AI agents, from visual analysis to original design and evidence-based verification.</p>
-<p><code>Agent Skills</code> <code>UI/UX</code> <code>Design Systems</code></p>
-<a href="https://github.com/YoussTech-Gn/Provenia">Explore repository →</a>
-</td>
-</tr>
-</table>
-
-### Applications
-
-<table>
-<tr>
-<td width="50%" valign="top">
-<h3><a href="https://github.com/YoussTech-Gn/daftar">Daftar</a></h3>
-<p>Offline-first credit ledger for small merchants. Multilingual, local storage, backups and payment records.</p>
-<p><code>Expo</code> <code>SQLite</code> <code>TypeScript</code></p>
-<a href="https://github.com/YoussTech-Gn/daftar">Explore repository →</a>
-</td>
-<td width="50%" valign="top">
-<h3><a href="https://github.com/YoussTech-Gn/Kribb">Kribb</a></h3>
-<p>Real-estate mobile application with property search, saved listings and authenticated data access.</p>
-<p><code>React Native</code> <code>Clerk</code> <code>Supabase</code></p>
-<a href="https://github.com/YoussTech-Gn/Kribb">Explore repository →</a>
-</td>
-</tr>
-</table>
+<div align="center">
+<a href="https://github.com/YoussTech-Gn/agentbrief"><img src="./assets/card-agentbrief.svg" width="410" alt="AgentBrief" /></a>
+<a href="https://github.com/YoussTech-Gn/Provenia"><img src="./assets/card-provenia.svg" width="410" alt="Provenia" /></a>
+<a href="https://github.com/YoussTech-Gn/daftar"><img src="./assets/card-daftar.svg" width="410" alt="Daftar" /></a>
+<a href="https://github.com/YoussTech-Gn/Kribb"><img src="./assets/card-kribb.svg" width="410" alt="Kribb" /></a>
+</div>
 
 [Explore all public repositories →](https://github.com/YoussTech-Gn?tab=repositories)
 
-## Engineering focus
-
-- **Agentic AI:** agent instructions, reusable skills, developer tooling and automation.
-- **Software engineering:** application architecture, authentication, data and maintainability.
-- **Web & mobile:** Next.js, React Native, Expo and TypeScript.
-- **Systems:** Python and ongoing study of Rust.
-
-## Technical toolkit
+## Stack
 
 <div align="center">
-<img src="https://skillicons.dev/icons?i=ts,js,py,rust,react,nextjs,nodejs,postgres,supabase,git&theme=dark&perline=10" alt="TypeScript, JavaScript, Python, Rust, React, Next.js, Node.js, PostgreSQL, Supabase and Git" />
+<img src="./assets/stack-ai.svg" width="270" alt="AI agents: agent instructions, reusable skills, developer tools, automation" />
+<img src="./assets/stack-web.svg" width="270" alt="Web and mobile: TypeScript, JavaScript, React Native, Expo, Next.js" />
+<img src="./assets/stack-data.svg" width="270" alt="Data and systems: Node.js, Python, PostgreSQL, Supabase, SQLite, Git, and Rust, which I am learning" />
 </div>
 
 ## GitHub activity
